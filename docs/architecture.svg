@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="680" viewBox="0 0 980 680" font-family="Inter, Segoe UI, sans-serif">
+  <rect width="980" height="680" fill="#18181B"/>
+  <text x="40" y="48" fill="#FAFAFA" font-size="24" font-weight="700">FORGE architecture</text>
+  <text x="40" y="72" fill="#A1A1AA" font-size="13">PySide6 QA workstation · pytest · coverage.py · Ruff · local HTTP</text>
+
+  <rect x="40" y="96" width="900" height="120" rx="8" fill="#212124" stroke="#3F3F46"/>
+  <text x="60" y="122" fill="#F59E0B" font-size="12" font-weight="700">UI LAYER</text>
+  <rect x="60" y="136" width="190" height="64" rx="6" fill="#2A2A2E" stroke="#52525B"/>
+  <text x="72" y="158" fill="#FAFAFA" font-size="12">MainWindow</text>
+  <text x="72" y="176" fill="#A1A1AA" font-size="10">nav · palette · toasts</text>
+  <rect x="266" y="136" width="300" height="64" rx="6" fill="#2A2A2E" stroke="#52525B"/>
+  <text x="278" y="158" fill="#FAFAFA" font-size="12">8 screens</text>
+  <text x="278" y="176" fill="#A1A1AA" font-size="10">dashboard · tests · results · coverage · lint · api · regression · reports</text>
+  <rect x="582" y="136" width="338" height="64" rx="6" fill="#2A2A2E" stroke="#52525B"/>
+  <text x="594" y="158" fill="#FAFAFA" font-size="12">Shared widgets</text>
+  <text x="594" y="176" fill="#A1A1AA" font-size="10">cards · chips · stat tiles · progress strip · trend chart · console · test tree</text>
+
+  <path d="M490 216 L490 246" stroke="#F59E0B" stroke-width="2" marker-end="url(#f)"/>
+  <defs><marker id="f" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6" fill="#F59E0B"/></marker></defs>
+  <text x="502" y="238" fill="#A1A1AA" font-size="11">controller signals · worker threads</text>
+
+  <rect x="40" y="252" width="900" height="150" rx="8" fill="#212124" stroke="#3F3F46"/>
+  <text x="60" y="278" fill="#F59E0B" font-size="12" font-weight="700">SERVICES · src/services</text>
+  <rect x="60" y="292" width="164" height="92" rx="6" fill="#2A2A2E" stroke="#52525B"/>
+  <text x="72" y="314" fill="#FAFAFA" font-size="12">ProjectController</text>
+  <text x="72" y="332" fill="#A1A1AA" font-size="10">open project · run</text>
+  <text x="72" y="348" fill="#A1A1AA" font-size="10">coverage · lint</text>
+  <text x="72" y="364" fill="#A1A1AA" font-size="10">persist history</text>
+  <rect x="240" y="292" width="150" height="92" rx="6" fill="#2A2A2E" stroke="#52525B"/>
+  <text x="252" y="314" fill="#FAFAFA" font-size="12">Discovery</text>
+  <text x="252" y="332" fill="#A1A1AA" font-size="10">Python ast</text>
+  <text x="252" y="348" fill="#A1A1AA" font-size="10">no execution</text>
+  <rect x="406" y="292" width="150" height="92" rx="6" fill="#2A2A2E" stroke="#52525B"/>
+  <text x="418" y="314" fill="#FAFAFA" font-size="12">Runner</text>
+  <text x="418" y="332" fill="#A1A1AA" font-size="10">pytest subprocess</text>
+  <text x="418" y="348" fill="#A1A1AA" font-size="10">JUnit XML</text>
+  <text x="418" y="364" fill="#A1A1AA" font-size="10">cancel · timeout</text>
+  <rect x="572" y="292" width="164" height="92" rx="6" fill="#2A2A2E" stroke="#52525B"/>
+  <text x="584" y="314" fill="#FAFAFA" font-size="12">Coverage · Ruff</text>
+  <text x="584" y="332" fill="#A1A1AA" font-size="10">temp data file</text>
+  <text x="584" y="348" fill="#A1A1AA" font-size="10">JSON output</text>
+  <text x="584" y="364" fill="#A1A1AA" font-size="10">read-only</text>
+  <rect x="752" y="292" width="168" height="92" rx="6" fill="#2A2A2E" stroke="#52525B"/>
+  <text x="764" y="314" fill="#FAFAFA" font-size="12">Reports · CI</text>
+  <text x="764" y="332" fill="#A1A1AA" font-size="10">JSON · HTML · PDF</text>
+  <text x="764" y="348" fill="#A1A1AA" font-size="10">Actions YAML</text>
+  <text x="764" y="364" fill="#A1A1AA" font-size="10">API lab · redaction</text>
+
+  <rect x="40" y="426" width="430" height="130" rx="8" fill="#2A2317" stroke="#B45309"/>
+  <text x="60" y="452" fill="#F59E0B" font-size="12" font-weight="700">EXECUTION BOUNDARY</text>
+  <text x="60" y="476" fill="#E4E4E7" font-size="11">argument lists only — no shell strings</text>
+  <text x="60" y="496" fill="#E4E4E7" font-size="11">cancellable subprocess · timeout · reaped</text>
+  <text x="60" y="516" fill="#E4E4E7" font-size="11">private temp dirs, cleaned up</text>
+  <text x="60" y="538" fill="#A1A1AA" font-size="10">Runs project code: not a sandbox — user must trust the project</text>
+
+  <rect x="490" y="426" width="430" height="130" rx="8" fill="#212124" stroke="#3F3F46"/>
+  <text x="510" y="452" fill="#F59E0B" font-size="12" font-weight="700">LOCAL STORAGE</text>
+  <text x="510" y="476" fill="#E4E4E7" font-size="11">settings.json · forge-history.db (WAL)</text>
+  <text x="510" y="496" fill="#E4E4E7" font-size="11">runs · api_calls · reports · logs</text>
+  <text x="510" y="516" fill="#A1A1AA" font-size="10">per-user data directory · no telemetry</text>
+  <text x="510" y="538" fill="#A1A1AA" font-size="10">API history stores redacted requests only</text>
+
+  <text x="40" y="592" fill="#A1A1AA" font-size="11">Data flow: user action → controller → worker thread/subprocess → parsed result → Qt signal → view → local history/report.</text>
+  <text x="40" y="612" fill="#A1A1AA" font-size="11">Discovery never imports the target project; coverage and lint never modify it.</text>
+  <text x="40" y="638" fill="#71717A" font-size="10">The only file FORGE writes into a project is .github/workflows/ci.yml, after explicit confirmation.</text>
+</svg>

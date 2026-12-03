@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "forge-quality-studio"
+version = "1.0.0"
+description = "FORGE — native desktop test automation and quality intelligence studio"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "FORGE Studio" }]
+dependencies = [
+    "PySide6>=6.6,<7",
+    "requests>=2.31",
+    "reportlab>=4.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "pytest-qt>=4.4", "coverage[toml]>=7.4", "ruff>=0.6", "pyinstaller>=6.6"]
+
+[project.scripts]
+forge = "src.app:main"
+
+[tool.setuptools]
+packages = ["src", "src.core", "src.security", "src.services", "src.ui", "src.ui.widgets", "src.ui.views"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+filterwarnings = ["ignore::DeprecationWarning"]
+
+[tool.coverage.run]
+source = ["src"]
+omit = ["src/app.py", "src/services/benchmarks.py"]
+
+[tool.coverage.report]
+skip_empty = true
+precision = 1
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+extend-exclude = [".venv", "sample_project"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B"]
+ignore = ["E501"]

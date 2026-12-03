@@ -1,0 +1,54 @@
+{
+  "generated_at": "2026-12-03 14:17:33",
+  "environment": {
+    "platform": "Linux-4.19.0-gvisor-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "qt_platform": "offscreen",
+    "cpu_count": 2
+  },
+  "startup": {
+    "bootstrap_to_window_shown_ms": 272.1,
+    "max_rss_mb": 180.3,
+    "window_visible": true
+  },
+  "sample_project": {
+    "path": "<portfolio>/FORGE/sample_project",
+    "test_files": 3,
+    "discovered_tests": 13,
+    "python_files": 5,
+    "lines": 148
+  },
+  "discovery_ms": 1.67,
+  "pytest": {
+    "wall_ms": 421.63,
+    "tests": 13,
+    "passed": 12,
+    "failed": 1,
+    "skipped": 0,
+    "exit_code": 1
+  },
+  "coverage": {
+    "percent": 94.52,
+    "files": 5,
+    "wall_ms": 1004.27
+  },
+  "lint": {
+    "issues": 1,
+    "wall_ms": 57.64
+  },
+  "reports": {
+    "json_ms": 0.43,
+    "json_kb": 5.5,
+    "html_ms": 0.23,
+    "html_kb": 7.2,
+    "pdf_ms": 10.9,
+    "pdf_kb": 4.3,
+    "workflow_generation_ms": 0.02,
+    "workflow_lines": 54
+  },
+  "notes": [
+    "Measured against FORGE/sample_project (13 tests, one intentional failure).",
+    "pytest and coverage run in subprocesses with a cold interpreter each time.",
+    "Headless Qt (offscreen) in a Linux container; Windows and macOS were not measured."
+  ]
+}
